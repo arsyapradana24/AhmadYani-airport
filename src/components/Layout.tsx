@@ -184,7 +184,7 @@ export function Layout({ children }: { children: ReactNode }) {
             <div className="md:col-span-4 space-y-4">
               <div className="inline-flex items-center rounded-sm bg-white px-3.5 py-2.5">
                 <img
-                  src="/assets/aistudio/Angkasa_0ad859cc.png"
+                  src="/assets/ryudanzx/Angkasa_0ad859cc.png"
                   alt="Logo Angkasa Pura Airports"
                   className="h-10 w-auto object-contain sm:h-11"
                 />
