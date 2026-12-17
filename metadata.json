@@ -1,0 +1,6 @@
+{
+  "name": "Bandara Internasional Jenderal Ahmad Yani Semarang (SRG)",
+  "description": "Portal informasi penerbangan, layanan bandara, panduan penumpang, dan pemesanan layanan khusus Bandara Internasional Jenderal Ahmad Yani Semarang (SRG).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
